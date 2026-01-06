@@ -21,7 +21,7 @@ To clone and run this application, you'll need [Git](https://git-scm.com/downloa
 
 ```
 # Clone this repository
-$ git clone https://github.com/MehmetBozkir/React-eCommorce-Website-.git
+$ git clone https://github.com/hamad-s-issa/React-eCommorce-Website
 
 # Go into the repository
 $ cd React-eCommorce-Website
